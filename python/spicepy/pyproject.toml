@@ -1,0 +1,13 @@
+[project]
+name = "spicepy-samples"
+version = "0.1.0"
+description = "Spice.ai samples that query with spicepy"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib",
+    "pandas",
+    "spicepy @ git+https://github.com/spiceai/spicepy",
+]
+
+[tool.uv]
+package = false
