@@ -12,7 +12,7 @@ uv sync --locked
 
 Run a script with `uv run`, for example `uv run gas_usage.py <api-key>`.
 
-Pass your API key to to each script as its first argument. Get a free API key from [spice.ai](https://spice.ai).
+Pass your API key to each script as its first argument. Get a free API key from [spice.ai](https://spice.ai).
 
 ## Snippets
 

@@ -1068,7 +1068,7 @@ wheels = [
 [[package]]
 name = "spicepy"
 version = "4.0.1"
-source = { git = "https://github.com/spiceai/spicepy#89697715c2c429f149e84b8badb3b0c663edbcfc" }
+source = { git = "https://github.com/spiceai/spicepy?rev=89697715c2c429f149e84b8badb3b0c663edbcfc#89697715c2c429f149e84b8badb3b0c663edbcfc" }
 dependencies = [
     { name = "certifi" },
     { name = "pandas" },
@@ -1090,7 +1090,7 @@ dependencies = [
 requires-dist = [
     { name = "matplotlib" },
     { name = "pandas" },
-    { name = "spicepy", git = "https://github.com/spiceai/spicepy" },
+    { name = "spicepy", git = "https://github.com/spiceai/spicepy?rev=89697715c2c429f149e84b8badb3b0c663edbcfc" },
 ]
 
 [[package]]

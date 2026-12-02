@@ -6,7 +6,7 @@ requires-python = ">=3.11"
 dependencies = [
     "matplotlib",
     "pandas",
-    "spicepy @ git+https://github.com/spiceai/spicepy",
+    "spicepy @ git+https://github.com/spiceai/spicepy@89697715c2c429f149e84b8badb3b0c663edbcfc",
 ]
 
 [tool.uv]
