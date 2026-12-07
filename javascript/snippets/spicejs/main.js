@@ -1,6 +1,6 @@
 /* npm install @spiceai/spice --save
  * or
- * yarn add @spiceai/spice
+ * npm install @spiceai/spice
  */
 import { SpiceClient } from '@spiceai/spice';
 
