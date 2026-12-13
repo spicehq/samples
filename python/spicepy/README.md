@@ -2,19 +2,17 @@
 
 ## Requirements
 
-Python 3.7+ with the following packages:
+Python 3.11+ and [uv](https://docs.astral.sh/uv/). `pyproject.toml` declares the packages (matplotlib, pandas, spicepy) and `uv.lock` pins them.
 
-- matplotlib
-- pandas
-- pyarrow
-
-Install packages with pip:
+Install the locked packages:
 
 ```bash
-pip install -r requirements.txt
+uv sync --locked
 ```
 
-Pass your API key to to each script as its first argument. Get a free API key from [spice.ai](https://spice.ai).
+Run a script with `uv run`, for example `uv run gas_usage.py <api-key>`.
+
+Pass your API key to each script as its first argument. Get a free API key from [spice.ai](https://spice.ai).
 
 ## Snippets
 
